@@ -32,5 +32,6 @@ flutter build ios --simulator
 
 ## Материалы практики
 
-- [Отчёт](report.docx)
-
+- Отчёт по ознакомительной практике ([Word](report.docx), [PDF](report.pdf)).
+- [Презентационные материалы к докладу](presentation.pdf).
+- [Проверки и сборки Android и iOS](https://github.com/ivanlitsov/introductory-internship/actions/runs/46119094020).
